@@ -1,0 +1,42 @@
+---
+source: tests/integration.rs
+expression: json
+---
+{
+  "schema_version": "1",
+  "files": [
+    {
+      "path": "<tmp>/imports.ts",
+      "language": "typescript",
+      "symbols": [],
+      "imports": [
+        {
+          "specifier": "react"
+        },
+        {
+          "specifier": "./missing"
+        },
+        {
+          "specifier": "node:path"
+        }
+      ]
+    }
+  ],
+  "unresolved": [
+    {
+      "from_file": "<tmp>/imports.ts",
+      "specifier": "react",
+      "reason": "external_package"
+    },
+    {
+      "from_file": "<tmp>/imports.ts",
+      "specifier": "./missing",
+      "reason": "file_not_found"
+    },
+    {
+      "from_file": "<tmp>/imports.ts",
+      "specifier": "node:path",
+      "reason": "external_package"
+    }
+  ]
+}

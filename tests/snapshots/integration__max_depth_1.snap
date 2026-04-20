@@ -1,0 +1,32 @@
+---
+source: tests/integration.rs
+expression: json
+---
+{
+  "schema_version": "1",
+  "files": [
+    {
+      "path": "<tmp>/a.ts",
+      "language": "typescript",
+      "symbols": [],
+      "imports": [
+        {
+          "specifier": "./b",
+          "resolved_path": "<tmp>/b.ts"
+        }
+      ]
+    },
+    {
+      "path": "<tmp>/b.ts",
+      "language": "typescript",
+      "symbols": [],
+      "imports": [
+        {
+          "specifier": "./c",
+          "resolved_path": "<tmp>/c.ts"
+        }
+      ]
+    }
+  ],
+  "unresolved": []
+}

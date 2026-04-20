@@ -1,0 +1,26 @@
+[package]
+name = "diglett"
+version = "0.1.0"
+edition = "2024"
+description = "Dig into your codebase: extract symbols and cross-file references"
+
+[[bin]]
+name = "diglett"
+path = "src/main.rs"
+
+[dependencies]
+clap      = { version = "4.6.1",  features = ["derive"] }
+serde     = { version = "1.0.228", features = ["derive"] }
+serde_json = "1.0.149"
+tree-sitter            = "0.23.2"
+tree-sitter-typescript = "0.23.2"
+anyhow  = "1.0.102"
+walkdir = "2.5.0"
+
+[dev-dependencies]
+insta    = { version = "1.47.2", features = ["json"] }
+tempfile = "3.27.0"
+
+[profile.release]
+strip = true
+lto   = true

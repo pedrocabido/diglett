@@ -1,0 +1,16 @@
+---
+source: tests/integration.rs
+expression: json
+---
+{
+  "schema_version": "1",
+  "files": [
+    {
+      "path": "<tmp>/empty.ts",
+      "language": "typescript",
+      "symbols": [],
+      "imports": []
+    }
+  ],
+  "unresolved": []
+}

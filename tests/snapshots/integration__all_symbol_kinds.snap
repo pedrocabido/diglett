@@ -1,0 +1,47 @@
+---
+source: tests/integration.rs
+expression: json
+---
+{
+  "schema_version": "1",
+  "files": [
+    {
+      "path": "<tmp>/all_kinds.ts",
+      "language": "typescript",
+      "symbols": [
+        {
+          "name": "greet",
+          "kind": "function",
+          "line": 2
+        },
+        {
+          "name": "Dog",
+          "kind": "class",
+          "line": 3
+        },
+        {
+          "name": "Animal",
+          "kind": "interface",
+          "line": 4
+        },
+        {
+          "name": "ID",
+          "kind": "type_alias",
+          "line": 5
+        },
+        {
+          "name": "Color",
+          "kind": "enum",
+          "line": 6
+        },
+        {
+          "name": "VERSION",
+          "kind": "variable",
+          "line": 7
+        }
+      ],
+      "imports": []
+    }
+  ],
+  "unresolved": []
+}
